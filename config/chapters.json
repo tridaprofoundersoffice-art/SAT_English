@@ -1,0 +1,210 @@
+{
+  "chapters": [
+    {
+      "id": "Central_Ideas_and_Details",
+      "name": "Central Ideas & Details",
+      "domain": "Information and Ideas",
+      "summary": "Reading for what the passage states",
+      "available": true,
+      "docs": {
+        "notes": "pdfs/central-ideas-and-details/notes.docx",
+        "classwork": "pdfs/central-ideas-and-details/classwork.docx",
+        "classwork_key": "pdfs/central-ideas-and-details/classwork-answer-key.docx",
+        "homework": "pdfs/central-ideas-and-details/homework.docx",
+        "homework_key": "pdfs/central-ideas-and-details/homework-answer-key.docx"
+      }
+    },
+    {
+      "id": "Text_Structure_and_Purpose",
+      "name": "Text Structure & Purpose",
+      "domain": "Craft and Structure",
+      "summary": "Why the author organised the passage this way",
+      "available": true,
+      "docs": {
+        "notes": "pdfs/text-structure-and-purpose/notes.docx",
+        "classwork": "pdfs/text-structure-and-purpose/classwork.docx",
+        "classwork_key": "pdfs/text-structure-and-purpose/classwork-answer-key.docx",
+        "homework": "pdfs/text-structure-and-purpose/homework.docx",
+        "homework_key": "pdfs/text-structure-and-purpose/homework-answer-key.docx"
+      }
+    },
+    {
+      "id": "Inferences",
+      "name": "Inferences",
+      "domain": "Information and Ideas",
+      "summary": "Reading for what the passage implies, not states",
+      "available": true,
+      "docs": {
+        "notes": "pdfs/inferences/notes.docx",
+        "classwork": "pdfs/inferences/classwork.docx",
+        "classwork_key": "pdfs/inferences/classwork-answer-key.docx",
+        "homework": "pdfs/inferences/homework.docx",
+        "homework_key": "pdfs/inferences/homework-answer-key.docx"
+      }
+    },
+    {
+      "id": "Command_of_Evidence_Textual",
+      "name": "Command of Evidence: Textual",
+      "domain": "Information and Ideas",
+      "summary": "Choosing the quotation that proves the claim",
+      "available": true,
+      "docs": {
+        "notes": "pdfs/command-of-evidence-textual/notes.docx",
+        "classwork": "pdfs/command-of-evidence-textual/classwork.docx",
+        "classwork_key": "pdfs/command-of-evidence-textual/classwork-answer-key.docx",
+        "homework": "pdfs/command-of-evidence-textual/homework.docx",
+        "homework_key": "pdfs/command-of-evidence-textual/homework-answer-key.docx"
+      }
+    },
+    {
+      "id": "Command_of_Evidence_Quantitative",
+      "name": "Command of Evidence: Quantitative",
+      "domain": "Information and Ideas",
+      "summary": "Reading the passage against a graph or table",
+      "available": true,
+      "docs": {
+        "notes": "pdfs/command-of-evidence-quantitative/notes.docx",
+        "classwork": "pdfs/command-of-evidence-quantitative/classwork.docx",
+        "classwork_key": "pdfs/command-of-evidence-quantitative/classwork-answer-key.docx",
+        "homework": "pdfs/command-of-evidence-quantitative/homework.docx",
+        "homework_key": "pdfs/command-of-evidence-quantitative/homework-answer-key.docx"
+      }
+    },
+    {
+      "id": "Words_in_Context",
+      "name": "Words in Context",
+      "domain": "Craft and Structure",
+      "summary": "Precise meaning from surrounding clues",
+      "available": true,
+      "docs": {
+        "notes": "pdfs/words-in-context/notes.docx",
+        "classwork": "pdfs/words-in-context/classwork.docx",
+        "classwork_key": "pdfs/words-in-context/classwork-answer-key.docx",
+        "homework": "pdfs/words-in-context/homework.docx",
+        "homework_key": "pdfs/words-in-context/homework-answer-key.docx"
+      }
+    },
+    {
+      "id": "Cross_Text_Connections",
+      "name": "Cross-Text Connections",
+      "domain": "Craft and Structure",
+      "summary": "Comparing two passages on the same topic",
+      "available": true,
+      "docs": {
+        "notes": "pdfs/cross-text-connections/notes.docx",
+        "classwork": "pdfs/cross-text-connections/classwork.docx",
+        "classwork_key": "pdfs/cross-text-connections/classwork-answer-key.docx",
+        "homework": "pdfs/cross-text-connections/homework.docx",
+        "homework_key": "pdfs/cross-text-connections/homework-answer-key.docx"
+      }
+    },
+    {
+      "id": "Boundaries_Foundational",
+      "name": "Boundaries: Foundational",
+      "domain": "Standard English Conventions",
+      "summary": "Sentence and clause boundaries, the basics",
+      "available": true,
+      "docs": {
+        "notes": "pdfs/boundaries-foundational/notes.docx",
+        "classwork": "pdfs/boundaries-foundational/classwork.docx",
+        "classwork_key": "pdfs/boundaries-foundational/classwork-answer-key.docx",
+        "homework": "pdfs/boundaries-foundational/homework.docx",
+        "homework_key": "pdfs/boundaries-foundational/homework-answer-key.docx"
+      }
+    },
+    {
+      "id": "Boundaries_Introducing_and_Interrupting",
+      "name": "Boundaries: Introducing & Interrupting",
+      "domain": "Standard English Conventions",
+      "summary": "Punctuating introductions and interruptions",
+      "available": true,
+      "docs": {
+        "notes": "pdfs/boundaries-introducing-and-interrupting/notes.docx",
+        "classwork": "pdfs/boundaries-introducing-and-interrupting/classwork.docx",
+        "classwork_key": "pdfs/boundaries-introducing-and-interrupting/classwork-answer-key.docx",
+        "homework": "pdfs/boundaries-introducing-and-interrupting/homework.docx",
+        "homework_key": "pdfs/boundaries-introducing-and-interrupting/homework-answer-key.docx"
+      }
+    },
+    {
+      "id": "Boundaries_Comma_System",
+      "name": "Boundaries: Comma System",
+      "domain": "Standard English Conventions",
+      "summary": "The rules behind every comma",
+      "available": true,
+      "docs": {
+        "notes": "pdfs/boundaries-comma-system/notes.docx",
+        "classwork": "pdfs/boundaries-comma-system/classwork.docx",
+        "classwork_key": "pdfs/boundaries-comma-system/classwork-answer-key.docx",
+        "homework": "pdfs/boundaries-comma-system/homework.docx",
+        "homework_key": "pdfs/boundaries-comma-system/homework-answer-key.docx"
+      }
+    },
+    {
+      "id": "Boundaries_Advanced_and_Mixed",
+      "name": "Boundaries: Advanced & Mixed",
+      "domain": "Standard English Conventions",
+      "summary": "Colons, semicolons, dashes and mixed practice",
+      "available": true,
+      "docs": {
+        "notes": "pdfs/boundaries-advanced-and-mixed/notes.docx",
+        "classwork": "pdfs/boundaries-advanced-and-mixed/classwork.docx",
+        "classwork_key": "pdfs/boundaries-advanced-and-mixed/classwork-answer-key.docx",
+        "homework": "pdfs/boundaries-advanced-and-mixed/homework.docx",
+        "homework_key": "pdfs/boundaries-advanced-and-mixed/homework-answer-key.docx"
+      }
+    },
+    {
+      "id": "Form_Structure_Sense_Pronouns",
+      "name": "Form, Structure & Sense: Pronouns",
+      "domain": "Standard English Conventions",
+      "summary": "Pronoun case, number and clear reference",
+      "available": true,
+      "docs": {
+        "notes": "pdfs/form-structure-sense-pronouns/notes.docx",
+        "classwork": "pdfs/form-structure-sense-pronouns/classwork.docx",
+        "classwork_key": "pdfs/form-structure-sense-pronouns/classwork-answer-key.docx",
+        "homework": "pdfs/form-structure-sense-pronouns/homework.docx",
+        "homework_key": "pdfs/form-structure-sense-pronouns/homework-answer-key.docx"
+      }
+    },
+    {
+      "id": "Form_Structure_Sense_Verbs",
+      "name": "Form, Structure & Sense: Verbs",
+      "domain": "Standard English Conventions",
+      "summary": "Agreement, tense, mood and voice",
+      "available": true,
+      "docs": {
+        "notes": "pdfs/form-structure-sense-verbs/notes.docx",
+        "classwork": "pdfs/form-structure-sense-verbs/classwork.docx",
+        "classwork_key": "pdfs/form-structure-sense-verbs/classwork-answer-key.docx",
+        "homework": "pdfs/form-structure-sense-verbs/homework.docx",
+        "homework_key": "pdfs/form-structure-sense-verbs/homework-answer-key.docx"
+      }
+    },
+    {
+      "id": "Transitions_Core",
+      "name": "Transitions: Core",
+      "domain": "Expression of Ideas",
+      "summary": "Choosing the logical connector between ideas",
+      "available": true,
+      "docs": {
+        "notes": "pdfs/transitions-core/notes.docx",
+        "classwork": "pdfs/transitions-core/classwork.docx",
+        "classwork_key": "pdfs/transitions-core/classwork-answer-key.docx",
+        "homework": "pdfs/transitions-core/homework.docx",
+        "homework_key": "pdfs/transitions-core/homework-answer-key.docx"
+      }
+    },
+    {
+      "id": "Transitions_Advanced",
+      "name": "Transitions: Advanced",
+      "domain": "Expression of Ideas",
+      "summary": "Subtle and multi-step transitions",
+      "available": true,
+      "docs": {
+        "notes": "pdfs/transitions-advanced/notes.docx"
+      }
+    }
+  ]
+}
