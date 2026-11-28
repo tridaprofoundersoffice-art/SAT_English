@@ -1,0 +1,116 @@
+{
+  "chapters": [
+    {
+      "id": "Central_Ideas_and_Details",
+      "name": "Central Ideas & Details",
+      "domain": "Information and Ideas",
+      "summary": "Reading for what the passage states",
+      "available": true,
+      "docs": {
+        "notes": "pdfs/central-ideas-and-details/notes.pdf",
+        "classwork": "pdfs/central-ideas-and-details/classwork.pdf",
+        "classwork_key": "pdfs/central-ideas-and-details/classwork-answer-key.pdf",
+        "homework": "pdfs/central-ideas-and-details/homework.pdf",
+        "homework_key": "pdfs/central-ideas-and-details/homework-answer-key.pdf"
+      }
+    },
+    {
+      "id": "Text_Structure_and_Purpose",
+      "name": "Text Structure & Purpose",
+      "domain": "Craft and Structure",
+      "summary": "Why the author organised the passage this way",
+      "available": false
+    },
+    {
+      "id": "Inferences",
+      "name": "Inferences",
+      "domain": "Information and Ideas",
+      "summary": "Reading for what the passage implies, not states",
+      "available": false
+    },
+    {
+      "id": "Command_of_Evidence_Textual",
+      "name": "Command of Evidence: Textual",
+      "domain": "Information and Ideas",
+      "summary": "Choosing the quotation that proves the claim",
+      "available": false
+    },
+    {
+      "id": "Command_of_Evidence_Quantitative",
+      "name": "Command of Evidence: Quantitative",
+      "domain": "Information and Ideas",
+      "summary": "Reading the passage against a graph or table",
+      "available": false
+    },
+    {
+      "id": "Words_in_Context",
+      "name": "Words in Context",
+      "domain": "Craft and Structure",
+      "summary": "Precise meaning from surrounding clues",
+      "available": false
+    },
+    {
+      "id": "Cross_Text_Connections",
+      "name": "Cross-Text Connections",
+      "domain": "Craft and Structure",
+      "summary": "Comparing two passages on the same topic",
+      "available": false
+    },
+    {
+      "id": "Boundaries_Foundational",
+      "name": "Boundaries: Foundational",
+      "domain": "Standard English Conventions",
+      "summary": "Sentence and clause boundaries, the basics",
+      "available": false
+    },
+    {
+      "id": "Boundaries_Introducing_and_Interrupting",
+      "name": "Boundaries: Introducing & Interrupting",
+      "domain": "Standard English Conventions",
+      "summary": "Punctuating introductions and interruptions",
+      "available": false
+    },
+    {
+      "id": "Boundaries_Comma_System",
+      "name": "Boundaries: Comma System",
+      "domain": "Standard English Conventions",
+      "summary": "The rules behind every comma",
+      "available": false
+    },
+    {
+      "id": "Boundaries_Advanced_and_Mixed",
+      "name": "Boundaries: Advanced & Mixed",
+      "domain": "Standard English Conventions",
+      "summary": "Colons, semicolons, dashes and mixed practice",
+      "available": false
+    },
+    {
+      "id": "Form_Structure_Sense_Pronouns",
+      "name": "Form, Structure & Sense: Pronouns",
+      "domain": "Standard English Conventions",
+      "summary": "Pronoun case, number and clear reference",
+      "available": false
+    },
+    {
+      "id": "Form_Structure_Sense_Verbs",
+      "name": "Form, Structure & Sense: Verbs",
+      "domain": "Standard English Conventions",
+      "summary": "Agreement, tense, mood and voice",
+      "available": false
+    },
+    {
+      "id": "Transitions_Core",
+      "name": "Transitions: Core",
+      "domain": "Expression of Ideas",
+      "summary": "Choosing the logical connector between ideas",
+      "available": false
+    },
+    {
+      "id": "Transitions_Advanced",
+      "name": "Transitions: Advanced",
+      "domain": "Expression of Ideas",
+      "summary": "Subtle and multi-step transitions",
+      "available": false
+    }
+  ]
+}
